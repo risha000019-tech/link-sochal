@@ -1,0 +1,194 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Cairo', sans-serif;
+    background: linear-gradient(135deg, #FFF8F0 0%, #FFE8D1 100%);
+    color: var(--text-main);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 2rem 1rem;
+    position: relative;
+    overflow-x: hidden;
+}
+
+.container {
+    width: 100%;
+    max-width: 440px;
+    z-index: 2;
+    text-align: center;
+}
+
+/* تنسيق الشعار والرأس */
+.profile-header {
+    margin-bottom: 2rem;
+}
+
+.logo-wrapper {
+    position: relative;
+    width: 135px;
+    height: 135px;
+    margin: 0 auto 1rem;
+}
+
+.brand-logo {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    filter: drop-shadow(0 12px 20px rgba(59, 30, 8, 0.18));
+    animation: floatLogo 4s ease-in-out infinite;
+}
+
+.verified-badge {
+    position: absolute;
+    bottom: 8px;
+    right: 8px;
+    background: var(--brand-green);
+    color: #fff;
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.85rem;
+    border: 3px solid #fff;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
+
+.brand-title {
+    font-size: 2rem;
+    font-weight: 800;
+    color: var(--brand-brown);
+    line-height: 1.2;
+}
+
+.brand-title .en-sub {
+    font-family: 'Poppins', sans-serif;
+    font-size: 1.1rem;
+    color: var(--brand-orange);
+    display: block;
+    letter-spacing: 2px;
+}
+
+.brand-tagline {
+    font-size: 1rem;
+    color: var(--text-muted);
+    margin-top: 0.5rem;
+    font-weight: 600;
+}
+
+.location-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    background: rgba(245, 130, 32, 0.14);
+    color: var(--brand-brown);
+    padding: 5px 14px;
+    border-radius: var(--radius-pill);
+    font-size: 0.85rem;
+    font-weight: 600;
+    margin-top: 0.8rem;
+}
+
+/* تنسيق قائمة الروابط */
+.links-list {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.link-card {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: var(--card-bg);
+    backdrop-filter: blur(10px);
+    padding: 1rem 1.3rem;
+    border-radius: var(--radius-lg);
+    text-decoration: none;
+    color: var(--brand-brown);
+    border: 2px solid rgba(245, 130, 32, 0.15);
+    box-shadow: var(--shadow-soft);
+    transition: all 0.35s cubic-bezier(0.25, 0.8, 0.25, 1);
+    position: relative;
+    overflow: hidden;
+    opacity: 0; /* يظهر عبر الأنيميشن */
+}
+
+.link-card:hover {
+    transform: translateY(-4px) scale(1.02);
+    border-color: var(--brand-orange);
+    box-shadow: var(--shadow-hover);
+    background: #ffffff;
+}
+
+.link-card:active {
+    transform: scale(0.98);
+}
+
+.link-info {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    text-align: right;
+}
+
+.icon-box {
+    width: 48px;
+    height: 48px;
+    border-radius: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.5rem;
+    color: #fff;
+    flex-shrink: 0;
+    transition: transform 0.3s ease;
+}
+
+.link-card:hover .icon-box {
+    transform: rotate(-8deg) scale(1.1);
+}
+
+.link-text h2 {
+    font-size: 1.05rem;
+    font-weight: 800;
+    margin-bottom: 2px;
+}
+
+.link-text span {
+    font-size: 0.8rem;
+    color: var(--text-muted);
+    display: block;
+}
+
+.arrow-icon {
+    color: var(--brand-orange);
+    font-size: 1rem;
+    transition: transform 0.3s ease;
+}
+
+.link-card:hover .arrow-icon {
+    transform: translateX(-5px);
+}
+
+/* التذييل */
+.footer {
+    margin-top: 2.5rem;
+    font-size: 0.85rem;
+    color: var(--text-muted);
+}
+
+.footer .copyright {
+    display: block;
+    margin-top: 0.3rem;
+    font-family: 'Poppins', sans-serif;
+    font-size: 0.75rem;
+    opacity: 0.75;
+}
