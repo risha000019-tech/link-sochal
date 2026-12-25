@@ -1,0 +1,20 @@
+:root {
+    /* الألوان المستخرجة من شعار ريشة */
+    --brand-orange: #F58220;
+    --brand-orange-light: #FF9E44;
+    --brand-brown: #3B1E08;
+    --brand-yellow: #FFC800;
+    --brand-green: #28A745;
+
+    /* ألوان الخلفيات والنصوص */
+    --bg-cream: #FFF9F2;
+    --card-bg: rgba(255, 255, 255, 0.88);
+    --text-main: #2D1606;
+    --text-muted: #6E472B;
+
+    /* الظلال والزوايا */
+    --shadow-soft: 0 10px 30px rgba(59, 30, 8, 0.08);
+    --shadow-hover: 0 15px 35px rgba(245, 130, 32, 0.25);
+    --radius-lg: 22px;
+    --radius-pill: 50px;
+}
