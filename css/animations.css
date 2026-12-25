@@ -1,0 +1,98 @@
+/* خلفية هندسية متحركة (موشن جرافيك) */
+.bg-shapes {
+    position: fixed;
+    inset: 0;
+    z-index: 1;
+    pointer-events: none;
+    overflow: hidden;
+}
+
+.shape {
+    position: absolute;
+    opacity: 0.14;
+}
+
+/* أشكال سداسية مستوحاة من إطار الشعار */
+.hex-1 {
+    width: 240px;
+    height: 240px;
+    background: var(--brand-orange);
+    clip-path: polygon(25% 0%, 75% 0%, 100% 50%, 75% 100%, 25% 100%, 0% 50%);
+    top: -60px;
+    left: -60px;
+    animation: rotateSlow 25s linear infinite;
+}
+
+.hex-2 {
+    width: 180px;
+    height: 180px;
+    background: var(--brand-brown);
+    clip-path: polygon(25% 0%, 75% 0%, 100% 50%, 75% 100%, 25% 100%, 0% 50%);
+    bottom: -40px;
+    right: -40px;
+    animation: rotateSlow 20s linear infinite reverse;
+}
+
+.circle-1 {
+    width: 120px;
+    height: 120px;
+    background: var(--brand-yellow);
+    border-radius: 50%;
+    top: 45%;
+    right: 10%;
+    animation: floatBg 7s ease-in-out infinite;
+}
+
+/* تأثير اللمعان على البطاقة المميزة (واتساب) */
+.link-card.featured::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 50%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.6), transparent);
+    transform: skewX(-25deg);
+    animation: shineEffect 4s infinite;
+}
+
+/* حركات Keyframes */
+@keyframes floatLogo {
+    0%, 100% { transform: translateY(0px); }
+    50% { transform: translateY(-8px); }
+}
+
+@keyframes rotateSlow {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+}
+
+@keyframes floatBg {
+    0%, 100% { transform: translate(0, 0); }
+    50% { transform: translate(-15px, -20px); }
+}
+
+@keyframes shineEffect {
+    0%, 60% { left: -100%; }
+    100% { left: 200%; }
+}
+
+@keyframes slideUpCard {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.fade-in-down {
+    animation: fadeInDown 0.8s ease forwards;
+}
+
+@keyframes fadeInDown {
+    from { opacity: 0; transform: translateY(-20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
